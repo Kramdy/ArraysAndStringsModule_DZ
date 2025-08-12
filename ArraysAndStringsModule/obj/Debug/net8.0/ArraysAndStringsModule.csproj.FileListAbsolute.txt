@@ -1,0 +1,14 @@
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\bin\Debug\net8.0\ArraysAndStringsModule.exe
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\bin\Debug\net8.0\ArraysAndStringsModule.deps.json
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\bin\Debug\net8.0\ArraysAndStringsModule.runtimeconfig.json
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\bin\Debug\net8.0\ArraysAndStringsModule.dll
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\bin\Debug\net8.0\ArraysAndStringsModule.pdb
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.AssemblyInfoInputs.cache
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.AssemblyInfo.cs
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.csproj.CoreCompileInputs.cache
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.dll
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\refint\ArraysAndStringsModule.dll
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.pdb
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ArraysAndStringsModule.genruntimeconfig.cache
+D:\C#_dz\Arrays_AndStrings_Module_dz_c#\ArraysAndStringsModule\obj\Debug\net8.0\ref\ArraysAndStringsModule.dll
